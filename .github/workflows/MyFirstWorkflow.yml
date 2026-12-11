@@ -15,5 +15,5 @@ jobs:
 
       - name: List all files
         run: |
-          echo "The repo of {{ github.repository }} contains the following
+          echo "The repo of {{ github.repository }} contains the following"
           tree
